@@ -1,5 +1,15 @@
 ####Consider to use builder pattern if there is too many fields in constructor
-Telescoping Constructor Pattern, Using Setter Method, Builder Pattern
+Pros
+  1. Possible to apply invariant
+  2. Possible to accept multiple varargs parameters
+  3. Possible to make multiple objects with one builder object
+
+Useful for class which
+  1. contains many fields
+  2. needs static factory methods
+  3. contains many optional fields
+
+Telescoping Constructor Pattern, Java Bean Pattern, Builder Pattern
 
 [Telescoping Constructor Pattern](http://www.captaindebug.com/2011/05/telescoping-constructor-antipattern.html#.VV1RdVmeDRY)
 ```
