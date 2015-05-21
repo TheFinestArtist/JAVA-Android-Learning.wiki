@@ -2,23 +2,23 @@
 
 Case of String
 ```
-//Creating two String objects
+// Creating two String objects
 String s = new String("Hello World");
 
-//Creating one String object
+// Creating one String object
 String s = "Hello World";
 ```
 
 Case of static factory methods
 ```
-//Creating Boolean object
+// Creating Boolean object
 Boolean b = Boolean("false");
 
-//Reusing Boolean object
+// Reusing Boolean object
 Boolean b = Boolean.valueOf("true");
 ```
 
-Case of
+Use case of static initializer
 ```
 public class Person {
   private final Date birthDate;
@@ -67,7 +67,7 @@ Times to run isBabyBoomer 100,000 times
 
 User primitives instead of auto-boxed-primitives and watch out unintentional auto-boxing
 ```
-//Takes 43 seconds
+// Takes 43 seconds
 public static void main(String... args) {
   Long sum = 0L;
   for (long i = 0; i < i < Integer.MAX_VALUE; i++) {
@@ -76,7 +76,7 @@ public static void main(String... args) {
   System.out.println(sum);
 }
 
-//Takes 6.8 seconds
+// Takes 6.8 seconds
 public static void main(String... args) {
   long sum = 0L;
   for (long i = 0; i < i < Integer.MAX_VALUE; i++) {
