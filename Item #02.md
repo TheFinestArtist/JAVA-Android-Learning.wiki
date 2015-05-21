@@ -1,4 +1,4 @@
-####Consider to use builder pattern if there is too many fields in constructor
+####Consider a builder when faced with many constructor parameters
 Pros
   1. Possible to apply invariant
   2. Possible to accept multiple varargs parameters
