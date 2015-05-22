@@ -10,3 +10,78 @@ Why?
   * No guarantee that they’ll get executed at all
   * Severe performance penalty for using finalizers
     * Object creation and deletion slowed down
+  * Finalizer thread was running at a lower priority than another application thread
+
+Termination Methods
+  * private validation methods to check whether current object has been terminated, ```throw IllegalStateException``` if it has been.
+  * other methods run the validation methods at first
+  * examples
+    * close() methods on OutputStream, InputStream, java.sql.Connection
+    * cancel() methods on Timer
+    * Graphics.dispost(), Window.dispose()
+
+Use case of Termination Methods
+  * invoke termination methods in finalizer just in case
+  * leave a log if current object never has not yet called termination methods before finalizer calls it
+```
+  FileInputStream fileInputStream = new FileInputStream();
+  try {
+    ...
+  } catch(Exception e) {
+    e.printStactTrace();
+  } finally {
+    fileInputStream.close();
+  }
+```
+
+How to override Finalizer
+```
+// Manual finalizer chaining
+@Override protected void finalize() throws Throwable {
+  try {
+    ... // Finalize subclass state
+  } finally {
+    super.finalize();
+  }
+}
+```
+
+[Finalizer Guardian Example](http://stackoverflow.com/questions/6872857/how-does-a-finalizer-guardian-work-in-java)
+  * If a subclass implementor overrides a superclass finalizer but forgets to invoke the superclass finalizer
+
+```
+public class Parent {
+
+    public static void main(final String[] args) throws Exception {
+        doIt();
+        System.gc();
+        Thread.sleep(5000); //  5 sec sleep
+    }
+
+    @SuppressWarnings("unused")
+    private final Object guardian = new Object() {
+        @Override protected void finalize() {
+            doFinalize();
+        }
+    };
+
+    private void doFinalize() {
+        System.out.println("Finalize of class Parent");
+    }
+
+    public static void doIt() {
+        Child c = new Child();
+        System.out.println(c);
+    }
+
+}
+
+class Child extends Parent {
+
+    // Note, Child class does not call super.finalize()
+    @Override protected void finalize() {
+        System.out.println("Finalize of class Child");
+    }
+
+}
+```
