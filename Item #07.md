@@ -24,14 +24,14 @@ Use case of Termination Method
    * invoke termination method in finalizer just in case
    * leave a log if current object never has not yet called termination method before finalizer calls it
 ```
-   FileInputStream fileInputStream = new FileInputStream();
-   try {
-      ...
-   } catch(Exception e) {
-      e.printStactTrace();
-   } finally {
-      fileInputStream.close();
-   }
+FileInputStream fileInputStream = new FileInputStream();
+try {
+   ...
+} catch(Exception e) {
+   e.printStactTrace();
+} finally {
+   fileInputStream.close();
+}
 ```
 
 How to override Finalizer

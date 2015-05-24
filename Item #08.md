@@ -19,83 +19,83 @@ General Contract to override equals method
 Symmetric violation example
 ```
 // Broken - violates symmetry!
-   public final class CaseInsensitiveString {
-       private final String s;
-       public CaseInsensitiveString(String s) {
-           if (s == null)
-               throw new NullPointerException();
-           this.s = s;
-       }
-       // Broken - violates symmetry!
-       @Override public boolean equals(Object o) {
-           if (o instanceof CaseInsensitiveString)
-               return s.equalsIgnoreCase(
-                   ((CaseInsensitiveString) o).s);
-           if (o instanceof String)  // One-way interoperability!
-               return s.equalsIgnoreCase((String) o);
-           return false;
-       }
-       ...  // Remainder omitted
-   }
+public final class CaseInsensitiveString {
+    private final String s;
+    public CaseInsensitiveString(String s) {
+        if (s == null)
+            throw new NullPointerException();
+        this.s = s;
+    }
+    // Broken - violates symmetry!
+    @Override public boolean equals(Object o) {
+        if (o instanceof CaseInsensitiveString)
+            return s.equalsIgnoreCase(
+                ((CaseInsensitiveString) o).s);
+        if (o instanceof String)  // One-way interoperability!
+            return s.equalsIgnoreCase((String) o);
+        return false;
+    }
+    ...  // Remainder omitted
+}
 
-   CaseInsensitiveString cis = new CaseInsensitiveString("Polish");
-   String s = "polish";
+CaseInsensitiveString cis = new CaseInsensitiveString("Polish");
+String s = "polish";
 
-   cis.equals(s) == true;
-   s.equals(cis) == false;
+cis.equals(s) == true;
+s.equals(cis) == false;
 ```
 
 There is no way to extend an instantiable class and add a value component while preserving the equals
 ```
-   public class Point {
-       private final int x;
-       private final int y;
-       public Point(int x, int y) {
-          this.x = x;
-          this.y = y; }
-       @Override public boolean equals(Object o) {
-           if (!(o instanceof Point))
-               return false;
-           Point p = (Point)o;
-           return p.x == x && p.y == y;
-       }
-       ...  // Remainder omitted
-   }
+public class Point {
+    private final int x;
+    private final int y;
+    public Point(int x, int y) {
+       this.x = x;
+       this.y = y; }
+    @Override public boolean equals(Object o) {
+        if (!(o instanceof Point))
+            return false;
+        Point p = (Point)o;
+        return p.x == x && p.y == y;
+    }
+    ...  // Remainder omitted
+}
 
-   public class ColorPoint extends Point {
-       private final Color color;
-       public ColorPoint(int x, int y, Color color) {
-           super(x, y);
-           this.color = color;
-       }
-       ...  // Remainder omitted
-   }
+public class ColorPoint extends Point {
+    private final Color color;
+    public ColorPoint(int x, int y, Color color) {
+        super(x, y);
+        this.color = color;
+    }
+    ...  // Remainder omitted
+}
 
-   // Broken - violates symmetry!
-   @Override public boolean equals(Object o) {
-       if (!(o instanceof ColorPoint))
-          return false;
-       return super.equals(o) && ((ColorPoint) o).color == color;
-   }
+// Broken - violates symmetry!
+@Override public boolean equals(Object o) {
+    if (!(o instanceof ColorPoint))
+       return false;
+    return super.equals(o) && ((ColorPoint) o).color == color;
+}
 
-   // Broken - violates transitivity!
-   @Override public boolean equals(Object o) {
-       if (!(o instanceof Point))
-           return false;
-       // If o is a normal Point, do a color-blind comparison
-       if (!(o instanceof ColorPoint))
-           return o.equals(this);
-       // o is a ColorPoint; do a full comparison
-       return super.equals(o) && ((ColorPoint)o).color == color;
-   }
+// Broken - violates transitivity!
+@Override public boolean equals(Object o) {
+    if (!(o instanceof Point))
+        return false;
+    // If o is a normal Point, do a color-blind comparison
+    if (!(o instanceof ColorPoint))
+        return o.equals(this);
+    // o is a ColorPoint; do a full comparison
+    return super.equals(o) && ((ColorPoint)o).color == color;
+}
 
-   ColorPoint p1 = new ColorPoint(1, 2, Color.RED);
-   Point p2 = new Point(1, 2);
-   ColorPoint p3 = new ColorPoint(1, 2, Color.BLUE);
+ColorPoint p1 = new ColorPoint(1, 2, Color.RED);
+Point p2 = new Point(1, 2);
+ColorPoint p3 = new ColorPoint(1, 2, Color.BLUE);
 
-   p1.equals(p2) == true;
-   p2.equals(p3) == true;
-   p1.equals(p3) == false;
+p1.equals(p2) == true;
+p2.equals(p3) == true;
+p1.equals(p3) == false;
 ```
 
 Null check
@@ -112,6 +112,7 @@ Null check
 Recipe for a high-quality equals method
    1. Use the == operator to check if the argument is a reference to this object
    2. Use the instanceof operator to check if the argument has the correct type
+   
    ```
    @Override
    public boolean equals(Object o) {
