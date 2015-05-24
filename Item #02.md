@@ -1,13 +1,13 @@
 ####Consider a builder when faced with many constructor parameters
 Pros
-  1. Possible to apply invariant
-  2. Possible to accept multiple varargs parameters
-  3. Possible to make multiple objects with one builder object
+   1. Possible to apply invariant
+   2. Possible to accept multiple varargs parameters
+   3. Possible to make multiple objects with one builder object
 
 Useful for class which
-  1. contains many fields
-  2. needs static factory methods
-  3. contains many optional fields
+   1. contains many fields
+   2. needs static factory methods
+   3. contains many optional fields
 
 Telescoping Constructor Pattern, Java Bean Pattern, Builder Pattern
 
@@ -15,65 +15,65 @@ Telescoping Constructor Pattern, Java Bean Pattern, Builder Pattern
 ```
 public class FoodTelescopingDemo {
 
-  private final int id;
-  private final String name;
-  private final int calories;
-  private final int servingSize;
-  private final int fat;
-  private final String description;
+   private final int id;
+   private final String name;
+   private final int calories;
+   private final int servingSize;
+   private final int fat;
+   private final String description;
 
-  public FoodTelescopingDemo(int id, String name) {
-    this(id, name, 0, 0, 0, "default description");
-  }
+   public FoodTelescopingDemo(int id, String name) {
+      this(id, name, 0, 0, 0, "default description");
+   }
 
-  public FoodTelescopingDemo(int id, String name, int calories) {
-    this(id, name, calories, 0, 0, "default description");
-  }
+   public FoodTelescopingDemo(int id, String name, int calories) {
+      this(id, name, calories, 0, 0, "default description");
+   }
 
-  public FoodTelescopingDemo(int id, String name, int calories, int servingSize) {
-    this(id, name, calories, servingSize, 0, "default description");
-  }
+   public FoodTelescopingDemo(int id, String name, int calories, int servingSize) {
+      this(id, name, calories, servingSize, 0, "default description");
+   }
 
-  public FoodTelescopingDemo(int id, String name, int calories, int servingSize, int fat) {
-    this(id, name, calories, servingSize, fat, "default description");
-  }
+   public FoodTelescopingDemo(int id, String name, int calories, int servingSize, int fat) {
+      this(id, name, calories, servingSize, fat, "default description");
+   }
 
-  /**
+   /**
    * Main Constructor - actually builds the object
    */
-  public FoodTelescopingDemo(int id, String name, int calories, int servingSize, int fat,
+   public FoodTelescopingDemo(int id, String name, int calories, int servingSize, int fat,
       String description) {
-    this.id = id;
-    this.name = name;
-    this.calories = calories;
-    this.servingSize = servingSize;
-    this.fat = fat;
-    this.description = description;
-  }
+      this.id = id;
+      this.name = name;
+      this.calories = calories;
+      this.servingSize = servingSize;
+      this.fat = fat;
+      this.description = description;
+   }
 
-  public int getId() {
-    return id;
-  }
+   public int getId() {
+      return id;
+   }
 
-  public String getName() {
-    return name;
-  }
+   public String getName() {
+      return name;
+   }
 
-  public int getCalories() {
-    return calories;
-  }
+   public int getCalories() {
+      return calories;
+   }
 
-  public int getServingSize() {
-    return servingSize;
-  }
+   public int getServingSize() {
+      return servingSize;
+   }
 
-  public int getFat() {
-    return fat;
-  }
+   public int getFat() {
+      return fat;
+   }
 
-  public String getDescription() {
-    return description;
-  }
+   public String getDescription() {
+      return description;
+   }
 
 }
 ```
