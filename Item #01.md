@@ -1,13 +1,13 @@
-####Consider static factory methods instead of constructors
+###Consider static factory methods instead of constructors
 
-Pros
+####Pros
    1. Meaningful name for each constructor
    ```
    BigInteger.probablePrime()
    ```
    2. No need to create object every time if it's unnecessary
       * Choose to use cached object or create a new one
-   3. Possible to return subclass object **(NEED REVIEW)**
+   3. Possible to return subclass object
       * i.e) http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/6-b14/java/util/Collection.java#Collection
    4. Easy to create parameterized type object
    ```
@@ -18,11 +18,11 @@ Pros
    Map<String, List<String>> m = HashMap.newInstance();
    ```
 
-Cons
+####Cons
    1. Impossible to make subclass if a class is consist of static factory method without any public or protected constructor
    2. Hard to distinguish between static factory method and static method
 
-Naming Convention
+####Naming Convention
 ```
 valueOf()
 of()

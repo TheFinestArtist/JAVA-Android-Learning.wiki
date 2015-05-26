@@ -1,9 +1,9 @@
-####Always override toString
+###Always override toString
 
    * providing a good toString implementation makes your class much more pleasant to use
    * When practical, the toString method should return all of the interesting information contained in the object
    * Whether or not you decide to specify the format, you should clearly document your intentions
-   
+
    ```
       /**
        * Returns the string representation of this phone number.

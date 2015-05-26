@@ -1,22 +1,22 @@
-####Obey the general contract when overriding equals
+###Obey the general contract when overriding equals
 
-Conditions which you don't need to override equals method
+####Conditions which you don't need to override equals method
    * Each instance of the class is inherently unique
    * You don’t care whether the class provides a “logical equality” test
    * A super class has already overridden equals, and the super class behavior is appropriate for this class
    * The class is private or package-private, and you are certain that it sequals method will never be invoked
 
-Appropriate time to override equals method
+####Appropriate time to override equals method
    * a class has a notion of logical equality that differs from mere object identity
    * a superclass has not already overridden equals to implement the desired behavior
 
-General Contract to override equals method
+####General Contract to override equals method
    * Reflexive ```x.equals(x) = true```
    * Symmetric ```x.equals(y) = y.equals(x)```
    * Transitive ```x.equals(y) = y.equals(z) true => z.equals(x) = true```
    * Consistent ```x.equals(y) always has to be same if x, y value remains same```
 
-Symmetric violation example
+**Symmetric violation example**
 ```
 // Broken - violates symmetry!
 public final class CaseInsensitiveString {
@@ -45,7 +45,7 @@ cis.equals(s) == true;
 s.equals(cis) == false;
 ```
 
-There is no way to extend an instantiable class and add a value component while preserving the equals
+**There is no way to extend an instantiable class and add a value component while preserving the equals**
 ```
 public class Point {
     private final int x;
@@ -98,7 +98,7 @@ p2.equals(p3) == true;
 p1.equals(p3) == false;
 ```
 
-Null check
+**Null check**
 ```
 @Override public boolean equals(Object o) {
    // if o is null, instanceof will return false
@@ -109,10 +109,10 @@ Null check
 }
 ```
 
-Recipe for a high-quality equals method
+####Recipe for a high-quality equals method
    1. Use the == operator to check if the argument is a reference to this object
    2. Use the instanceof operator to check if the argument has the correct type
-   
+
    ```
    @Override
    public boolean equals(Object o) {

@@ -1,10 +1,10 @@
-####Always override hashCode when you override equals
+###Always override hashCode when you override equals
 You must override hashCode in every class that overrides equals
 
-The key provision that is violated when you fail to override hashCode
+####The key provision that is violated when you fail to override hashCode
    * If two objects are equal according to the equals(Object) method,then calling the hashCode method on each of the two objects must produce the same integer result.
 
-Simple Recipe
+####Simple Recipe
    1. Store some constant nonzero value, say, 17, in an int variable called result.
    2. For each significant field f in your object (each field taken into account by the
 equals method, that is), do the following:

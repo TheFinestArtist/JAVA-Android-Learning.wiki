@@ -1,8 +1,8 @@
-####Enforce the singleton property with a private constructor or an enum type
+###Enforce the singleton property with a private constructor or an enum type
 
 Hard to test client if the class itself is a singleton
 
-Two ways to make singleton before Java 1.5
+**Two ways to make singleton before Java 1.5**
 ```
 // Singleton with public final field
 public class Elvis {

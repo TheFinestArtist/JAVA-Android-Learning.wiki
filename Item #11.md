@@ -1,16 +1,16 @@
-####Override clone judiciously
+###Override clone judiciously
 
-Object's clone() method
+**Object's clone() method**
 ```
 protected native Object clone() throws CloneNotSupportedException;
 ```
-Cloneable interface
+**Cloneable interface**
 ```
 public interface Cloneable {
 }
 ```
 
-**[General contract](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/6-b14/java/lang/Object.java#Object.clone%28%29) for the clone method**
+####[General contract](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/6-b14/java/lang/Object.java#Object.clone%28%29) for the clone method
 
 > Creates and returns a copy of this object. The precise meaning of “copy” may depend on the class of the object. The general intent is that, for any object x, the expression  
 ```x.clone() != x```  
@@ -24,7 +24,7 @@ will be true, this is not an absolute requirement. Copying an object will typica
    * In practice, a class that implements Cloneable is expected to provide a properly functioning public clone() method.
    * clone() method functions as another constructor; you must ensure that it does no harm to the original object and that it properly establishes invariants on the clone
 
-Example #1
+**Example #1**
 ```
 public class Stack {
    private Object[] elements;
@@ -42,7 +42,7 @@ public class Stack {
 }
 ```
 
-Example #2
+**Example #2**
 ```
 public class HashTable implements Cloneable {
    private Entry[] buckets = ...;
@@ -86,13 +86,13 @@ public class HashTable implements Cloneable {
 }
 ```
 
-Conclusion
+####Conclusion
    * All classes that implement Cloneable should override clone
    * clone() method should first call super.clone and then fix any fields that need to be fixed
    * Do not make any interface which extends cloneable
    * Do not implement cloneable for any classe designed for inheritance
 
-Alternatives
+####Alternatives
    * Copy constructor
    ```
    public Yum(Yum yum);

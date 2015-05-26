@@ -1,6 +1,6 @@
-####Avoid creating unnecessary objects
+###Avoid creating unnecessary objects
 
-Case of String
+**Case of String**
 ```
 // Creating two String objects
 String s = new String("Hello World");
@@ -9,7 +9,7 @@ String s = new String("Hello World");
 String s = "Hello World";
 ```
 
-Case of static factory methods
+**Case of static factory methods**
 ```
 // Creating Boolean object
 Boolean b = Boolean("false");
@@ -18,7 +18,7 @@ Boolean b = Boolean("false");
 Boolean b = Boolean.valueOf("true");
 ```
 
-Use case of static initializer
+**Use case of static initializer**
 ```
 public class Person {
    private final Date birthDate;
