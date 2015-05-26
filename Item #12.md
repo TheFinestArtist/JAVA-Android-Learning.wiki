@@ -1,4 +1,4 @@
-###Consider implementing Comparable
+##Consider implementing Comparable
 **Comparable interface**
 ```
 public interface Comparable<T> {

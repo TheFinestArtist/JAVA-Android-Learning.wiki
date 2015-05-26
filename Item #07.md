@@ -1,4 +1,4 @@
-###Avoid finalizers
+##Avoid finalizers
 
 ####Finalizer or Finalize Methods
    * http://en.wikipedia.org/wiki/Finalizer

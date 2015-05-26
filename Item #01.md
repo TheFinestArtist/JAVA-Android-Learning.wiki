@@ -1,4 +1,4 @@
-###Consider static factory methods instead of constructors
+##Consider static factory methods instead of constructors
 
 ####Pros
    1. Meaningful name for each constructor

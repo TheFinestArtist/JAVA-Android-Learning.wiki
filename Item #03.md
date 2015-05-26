@@ -1,4 +1,4 @@
-###Enforce the singleton property with a private constructor or an enum type
+##Enforce the singleton property with a private constructor or an enum type
 
 Hard to test client if the class itself is a singleton
 

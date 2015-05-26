@@ -1,4 +1,4 @@
-###Enforce noninstantiability with a private constructor
+##Enforce noninstantiability with a private constructor
 
 **Utility classes are not intended to make any constructor**
   * private constructor can prevent to create an object

@@ -1,4 +1,4 @@
-###Obey the general contract when overriding equals
+##Obey the general contract when overriding equals
 
 ####Conditions which you don't need to override equals method
    * Each instance of the class is inherently unique

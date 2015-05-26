@@ -1,4 +1,4 @@
-###Eliminate obsolete object references
+##Eliminate obsolete object references
 
 Garbage-collected language can easily lead to the impression that you don’t have to think about memory management, but this isn’t quite true.
 
