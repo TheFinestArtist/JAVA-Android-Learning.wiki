@@ -24,11 +24,11 @@ public static final String CLASS_NAME = "Point";
 // Potential security hole!
 public static final Thing[] VALUES =  { ... };
 
-// Private array and add a public immutable list
+// Alternative #1: Private array and add a public immutable list
 private static final Thing[] PRIVATE_VALUES = { ... };
 public static final List<Thing> VALUES = Collections.unmodifiableList(Arrays.asList(PRIVATE_VALUES));
 
-// Private array and add a public method that returns a copy of a private array
+// Alternative #2: Private array and add a public method that returns a copy of a private array
 private static final Thing[] PRIVATE_VALUES = { ... };
 public static final Thing[] values() {
    return PRIVATE_VALUES.clone();
