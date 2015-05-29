@@ -98,7 +98,7 @@ p2.equals(p3) == true;
 p1.equals(p3) == false;
 ```
 
-**Null check**
+**Null check** - Use instanceof
 ```
 @Override public boolean equals(Object o) {
    // if o is null, instanceof will return false
