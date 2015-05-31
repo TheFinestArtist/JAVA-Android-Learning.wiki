@@ -1,6 +1,6 @@
 ##Consider a builder when faced with many constructor parameters
 
-####Pros
+####Advantages
    1. Possible to apply invariant
    2. Possible to accept multiple varargs parameters
    3. Possible to make multiple objects with one builder object

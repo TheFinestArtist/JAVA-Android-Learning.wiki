@@ -1,6 +1,6 @@
 ##Consider static factory methods instead of constructors
 
-####Pros
+####Advantages
    1. Meaningful name for each constructor
    ```
    BigInteger.probablePrime()
@@ -18,7 +18,7 @@
    Map<String, List<String>> m = HashMap.newInstance();
    ```
 
-####Cons
+####Disadvantages
    1. Impossible to make subclass if a class is consist of static factory method without any public or protected constructor
    2. Hard to distinguish between static factory method and static method
 
