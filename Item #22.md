@@ -53,7 +53,7 @@ Four kinds of nested classes
    }
    ```
    3. **anonymous classes**  
-   One common use of anonymous classes is to create function objects
+   One common use of anonymous classes is to create function objects  
    ```
    button.addActionListener(new ActionListener(){
       public void actionPerformed(ActionEvent e){
