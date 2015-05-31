@@ -25,8 +25,9 @@ Four kinds of nested classes
       * You can invoke methods on the enclosing instance or obtain a refer- ence to the enclosing instance using the qualified this construct
       * The association between a nonstatic member class instance and its enclosing instance is established when the former is created
       * The association takes up space in the nonstatic member class instance and adds time to its construction  
-      i.e One common use of a nonstatic member class is to define an Adapter  
-      
+
+   i.e One common use of a nonstatic member class is to define an Adapter  
+
    ```
    public class Outer {
       private int x = 100;
@@ -51,7 +52,8 @@ Four kinds of nested classes
       }
    }
    ```
-   * anonymous classes
+   3. **anonymous classes**  
+   One common use of anonymous classes is to create function objects
    ```
    button.addActionListener(new ActionListener(){
       public void actionPerformed(ActionEvent e){
@@ -59,7 +61,8 @@ Four kinds of nested classes
       }
    });
    ```
-   * local classes
+   4. **local classes**  
+   Local classes are the least frequently used of the four kinds of nested classes. A local class can be declared anywhere a local variable can be declared and obeys the same scoping rules
    ```
    public class Outer {
    	private String x = "outer";
