@@ -1,7 +1,7 @@
 ##Use function objects to represent strategies
 Java does not provide function pointers, but object references can be used to achieve a similar effect. Invoking a method on an object typically performs some operation on that object.
 
-```
+```java
 // Strategy interface
 public interface Comparator<T> {
    public int compare(T t1, T t2);
@@ -20,7 +20,7 @@ class StringLengthComparator implements Comparator<String> {
 ```
 
 Concrete strategy classes are often declared using anonymous classes
-```
+```java
 Arrays.sort(stringArray, new Comparator<String>() {
    public int compare(String s1, String s2) {
       return s1.length() - s2.length();
@@ -28,7 +28,7 @@ Arrays.sort(stringArray, new Comparator<String>() {
 });
 ```
 If it is to be executed repeatedly, consider storing the function object in a private static final field and reusing it
-```
+```java
 // Exporting a concrete strategy
 class Host {
    private static class StrLenCmp implements Comparator<String>, Serializable {

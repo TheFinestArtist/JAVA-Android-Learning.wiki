@@ -4,7 +4,7 @@
    * When practical, the toString method should return all of the interesting information contained in the object
    * Whether or not you decide to specify the format, you should clearly document your intentions
 
-   ```
+   ```java
       /**
        * Returns the string representation of this phone number.
        * The string consists of fourteen characters whose format

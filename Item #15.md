@@ -19,7 +19,7 @@ An immutable class is simply a class whose instances cannot be modified
    4. Make all fields private
    5. Ensure exclusive access to any mutable components
 
-```
+```java
 public final class Complex {
 
    private final double re;
@@ -92,7 +92,7 @@ public final class Complex {
    1. Immutable objects are simple
    2. Immutable objects are inherently thread-safe; they require no synchronization
    3. Immutable objects can be shared freely
-   ```
+   ```java
    public static final Complex ZERO = new Complex(0, 0);
    public static final Complex ONE  = new Complex(1, 0);
    public static final Complex I    = new Complex(0, 1);

@@ -20,7 +20,7 @@ equals method, that is), do the following:
    3. Return result.
    4. When you are finished writing the hashCode method, ask yourself whether equal instances have equal hash codes. Write unit tests to verify your intuition! If equal instances have unequal hash codes, figure out why and fix the problem.
 
-```
+```java
 // Lazily initialized, cached hashCode
 private volatile int hashCode;  // (See Item 71)
 @Override public int hashCode() {

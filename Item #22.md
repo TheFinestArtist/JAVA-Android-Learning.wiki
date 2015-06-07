@@ -4,7 +4,7 @@ Four kinds of nested classes
    1. **static member classes**  
    ordinary class that happens to be declared inside another class and has access to all of the enclosing class’s members, even those declared private  
    i.e. One common use of a static member class is as a public helper class, useful only in conjunction with its outer class
-   ```
+   ```java
    class Outer {
    	static class Inner {
    		void go() {
@@ -28,7 +28,7 @@ Four kinds of nested classes
 
    i.e One common use of a nonstatic member class is to define an Adapter  
 
-   ```
+   ```java
    public class Outer {
       private int x = 100;
 
@@ -54,7 +54,7 @@ Four kinds of nested classes
    ```
    3. **anonymous classes**  
    One common use of anonymous classes is to create function objects  
-   ```
+   ```java
    button.addActionListener(new ActionListener(){
       public void actionPerformed(ActionEvent e){
          comp.setText("Button has been clicked");
@@ -63,7 +63,7 @@ Four kinds of nested classes
    ```
    4. **local classes**  
    Local classes are the least frequently used of the four kinds of nested classes. A local class can be declared anywhere a local variable can be declared and obeys the same scoping rules
-   ```
+   ```java
    public class Outer {
    	private String x = "outer";
 

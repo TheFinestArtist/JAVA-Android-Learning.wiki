@@ -3,7 +3,7 @@
 Garbage-collected language can easily lead to the impression that you don’t have to think about memory management, but this isn’t quite true.
 
 Unintentional Object Retention Example
-```
+```java
 // Can you spot the "memory leak"?
 public class Stack {
    private Object[] elements;
@@ -50,7 +50,7 @@ public class Stack {
       * careful code inspection
       * aid of a debugging tool known as a "Heap Profiler"
 
-```
+```java
 // http://www.javalobby.org/java/forums/t19468.html
 // @author Santhosh Kumar T - santhosh@in.fiorano.com
 public class WeakPropertyChangeListener implements PropertyChangeListener{

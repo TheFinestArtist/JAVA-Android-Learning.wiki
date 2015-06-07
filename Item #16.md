@@ -4,7 +4,7 @@
    * Where the subclass and the superclass implementations are under the control of the same programmers
    * When extending classes specifically designed and documented for extension
 
-```
+```java
 // Broken - Inappropriate use of inheritance!
 public class InstrumentedHashSet<E> extends HashSet<E> {
 
@@ -32,7 +32,7 @@ public class InstrumentedHashSet<E> extends HashSet<E> {
    }
 }
 ```
-```
+```java
 // Wrapper class - uses composition in place of inheritance
 public class InstrumentedSet<E> extends ForwardingSet<E> {
 

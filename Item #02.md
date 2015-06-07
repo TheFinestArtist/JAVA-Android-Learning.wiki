@@ -13,7 +13,7 @@
 Telescoping Constructor Pattern, Java Bean Pattern, Builder Pattern
 
 **[Telescoping Constructor Pattern](http://www.captaindebug.com/2011/05/telescoping-constructor-antipattern.html#.VV1RdVmeDRY)**
-```
+```java
 public class FoodTelescopingDemo {
 
    private final int id;
@@ -80,44 +80,82 @@ public class FoodTelescopingDemo {
 ```
 
 **[Builder Pattern](http://en.wikipedia.org/wiki/Builder_pattern)**
-```
-class Car is
-  Can have GPS, trip computer and various numbers of seats. Can be a city car, a sports car, or a cabriolet.
+```java
+public class StreetMap {
+	private final Point origin;
+	private final Point destination;
 
-class CarBuilder is
-  method getResult() is
-      output:  a Car with the right options
-    Construct and return the car.
+	private final Color waterColor;
+	private final Color landColor;
+	private final Color highTrafficColor;
+	private final Color mediumTrafficColor;
+	private final Color lowTrafficColor;
 
-  method setSeats(number) is
-      input:  the number of seats the car may have.
-    Tell the builder the number of seats.
+	public static class Builder {
+		// Required parameters
+		private final Point origin;
+		private final Point destination;
 
-  method setCityCar() is
-    Make the builder remember that the car is a city car.
+		// Optional parameters - initialize with default values
+		private Color waterColor         = Color.BLUE;
+		private Color landColor          = new Color(30, 30, 30);
+		private Color highTrafficColor   = Color.RED;
+		private Color mediumTrafficColor = Color.YELLOW;
+		private Color lowTrafficColor    = Color.GREEN;
 
-  method setCabriolet() is
-    Make the builder remember that the car is a cabriolet.
+		public Builder(Point origin, Point destination) {
+			this.origin      = origin;
+			this.destination = destination;
+		}
 
-  method setSportsCar() is
-    Make the builder remember that the car is a sports car.
+		public Builder waterColor(Color color) {
+			waterColor = color;
+			return this;
+		}
 
-  method setTripComputer() is
-    Make the builder remember that the car has a trip computer.
+		public Builder landColor(Color color) {
+			landColor = color;
+			return this;
+		}
 
-  method unsetTripComputer() is
-    Make the builder remember that the car does not have a trip computer.
+		public Builder highTrafficColor(Color color) {
+			highTrafficColor = color;
+			return this;
+		}
 
-  method setGPS() is
-    Make the builder remember that the car has a global positioning system.
+		public Builder mediumTrafficColor(Color color) {
+			mediumTrafficColor = color;
+			return this;
+		}
 
-  method unsetGPS() is
-    Make the builder remember that the car does not have a global positioning system.
+		public Builder lowTrafficColor(Color color) {
+			lowTrafficColor = color;
+			return this;
+		}
 
-Construct a CarBuilder called carBuilder
-carBuilder.setSeats(2)
-carBuilder.setSportsCar()
-carBuilder.setTripComputer()
-carBuilder.unsetGPS()
-car := carBuilder.getResult()
+		public StreetMap build() {
+			return new StreetMap(this);
+		}
+
+	}
+
+	private StreetMap(Builder builder) {
+		// Required parameters
+		origin      = builder.origin;
+		destination = builder.destination;
+
+		// Optional parameters
+		waterColor         = builder.waterColor;
+		landColor          = builder.landColor;
+		highTrafficColor   = builder.highTrafficColor;
+		mediumTrafficColor = builder.mediumTrafficColor;
+		lowTrafficColor    = builder.lowTrafficColor;
+	}
+
+	public static void main(String args[]) {
+		StreetMap map = new StreetMap.Builder(new Point(50, 50), new Point(100,
+				100)).landColor(Color.GRAY).waterColor(Color.BLUE.brighter())
+				.build();
+	}
+}
 ```

@@ -1,7 +1,7 @@
 ##Design and document for inheritance or else prohibit it
 
 1. Class must document its self-use of overridable methods
-```
+```java
 public boolean remove(Object o)
 
    Removes a single instance of the specified element from this collection, if it

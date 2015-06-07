@@ -17,7 +17,7 @@
       * Classes with public mutable fields are not thread-safe
 
 ####Public static final fields
-```
+```java
 // Exception
 public static final String CLASS_NAME = "Point";
 

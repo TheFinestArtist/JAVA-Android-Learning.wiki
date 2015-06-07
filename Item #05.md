@@ -1,7 +1,7 @@
 ##Avoid creating unnecessary objects
 
 **Case of String**
-```
+```java
 // Creating two String objects
 String s = new String("Hello World");
 
@@ -10,7 +10,7 @@ String s = "Hello World";
 ```
 
 **Case of static factory methods**
-```
+```java
 // Creating Boolean object
 Boolean b = Boolean("false");
 
@@ -19,7 +19,7 @@ Boolean b = Boolean.valueOf("true");
 ```
 
 **Use case of static initializer**
-```
+```java
 public class Person {
    private final Date birthDate;
    // Other fields, methods, and constructor omitted
@@ -39,7 +39,7 @@ public class Person {
 }
 ```
 
-```
+```java
 class Person {
    private final Date birthDate;
    // Other fields, methods, and constructor omitted
@@ -69,7 +69,7 @@ Times to run isBabyBoomer 100,000 times
 
 
 User primitives instead of auto-boxed-primitives and watch out unintentional auto-boxing
-```
+```java
 // Takes 43 seconds
 public static void main(String... args) {
    Long sum = 0L;

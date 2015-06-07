@@ -1,7 +1,7 @@
 ##Use interfaces only to define types
 
 The constant interface pattern is a poor use of interfaces
-```
+```java
 // Constant interface antipattern - do not use!
 public interface PhysicalConstants {
    // Avogadro's number (1/mol)
@@ -14,7 +14,7 @@ public interface PhysicalConstants {
 ```
 
 If you want to export constants, there are several reasonable choices. If the constants are strongly tied to an existing class or interface, you should add them to the class or interface
-```
+```java
 // Constant utility class
 public class PhysicalConstants {
    private PhysicalConstants() { }  // Prevents instantiation

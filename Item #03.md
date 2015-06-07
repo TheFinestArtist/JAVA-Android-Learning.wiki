@@ -3,7 +3,7 @@
 Hard to test client if the class itself is a singleton
 
 **Two ways to make singleton before Java 1.5**
-```
+```java
 // Singleton with public final field
 public class Elvis {
    public static final Elvis INSTANCE = new Elvis();
@@ -17,7 +17,7 @@ public class Elvis {
    public static Elvis getInstatnce() { return INSTANCE; }
 }
 ```
-```
+```java
 // readResolve method to preserve singleton property
 private Object readResolve() {
    // Return the one true Elvis and let the garbage collector

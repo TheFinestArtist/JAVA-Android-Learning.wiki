@@ -5,7 +5,7 @@
 3. Interfaces allow the construction of nonhierarchical type frameworks
 4. Interfaces enable safe, powerful functionality enhancements
 5. You can combine the virtues of interfaces and abstract classes by providing an abstract skeletal implementation class to go with each nontrivial interface that you export
-   ```
+   ```java
    // Skeletal Implementation
    public abstract class AbstractMapEntry<K,V> implements Map.Entry<K,V> {
       // Primitive operations

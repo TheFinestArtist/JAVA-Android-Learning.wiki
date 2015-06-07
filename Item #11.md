@@ -1,11 +1,11 @@
 ##Override clone judiciously
 
 **Object's clone() method**
-```
+```java
 protected native Object clone() throws CloneNotSupportedException;
 ```
 **Cloneable interface**
-```
+```java
 public interface Cloneable {
 }
 ```
@@ -13,10 +13,10 @@ public interface Cloneable {
 ####[General contract](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/6-b14/java/lang/Object.java#Object.clone%28%29) for the clone method
 
 > Creates and returns a copy of this object. The precise meaning of “copy” may depend on the class of the object. The general intent is that, for any object x, the expression  
-```x.clone() != x```  
+`x.clone() != x`  
 will be true, and the expression  
-```x.clone().getClass() == x.getClass()```  
-will be true, but these are not absolute requirements. While it is typically the case that  ```x.clone().equals(x)```  
+`x.clone().getClass() == x.getClass()`  
+will be true, but these are not absolute requirements. While it is typically the case that  `x.clone().equals(x)`  
 will be true, this is not an absolute requirement. Copying an object will typically entail creating a new instance of its class, but it may require copying of internal data structures as well. No constructors are called.
 
    * If you override the clone method in a nonfinal class, you should return an object obtained by invoking super.clone()
@@ -25,7 +25,7 @@ will be true, this is not an absolute requirement. Copying an object will typica
    * clone() method functions as another constructor; you must ensure that it does no harm to the original object and that it properly establishes invariants on the clone
 
 **Example #1**
-```
+```java
 public class Stack {
    private Object[] elements;
    private int size = 0;
@@ -43,7 +43,7 @@ public class Stack {
 ```
 
 **Example #2**
-```
+```java
 public class HashTable implements Cloneable {
    private Entry[] buckets = ...;
    private static class Entry {
@@ -94,10 +94,10 @@ public class HashTable implements Cloneable {
 
 ####Alternatives
    * Copy constructor
-   ```
+   ```java
    public Yum(Yum yum);
    ```
    * Copy factory
-   ```
+   ```java
    public static Yum newInstance(Yum yum);
    ```

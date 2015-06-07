@@ -17,7 +17,7 @@
    * Consistent ```x.equals(y) always has to be same if x, y value remains same```
 
 **Symmetric violation example**
-```
+```java
 // Broken - violates symmetry!
 public final class CaseInsensitiveString {
     private final String s;
@@ -46,7 +46,7 @@ s.equals(cis) == false;
 ```
 
 **There is no way to extend an instantiable class and add a value component while preserving the equals**
-```
+```java
 public class Point {
     private final int x;
     private final int y;
@@ -99,7 +99,7 @@ p1.equals(p3) == false;
 ```
 
 **Null check** - Use instanceof
-```
+```java
 @Override public boolean equals(Object o) {
    // if o is null, instanceof will return false
    if (!(o instanceof MyType))
@@ -113,7 +113,7 @@ p1.equals(p3) == false;
    1. Use the == operator to check if the argument is a reference to this object
    2. Use the instanceof operator to check if the argument has the correct type
 
-   ```
+   ```java
    @Override
    public boolean equals(Object o) {
       if (o == this)

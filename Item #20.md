@@ -3,7 +3,7 @@
 * Tagged classes are verbose, error-prone, and inefficient
 * Tagged class is just a pallid imitation of a class hierarchy
 
-```
+```java
 // Tagged class - vastly inferior to a class hierarchy!
 class Figure {
 
@@ -44,7 +44,7 @@ class Figure {
    }
 }
 ```
-```
+```java
 // Class hierarchy replacement for a tagged class
 abstract class Figure {
    abstract double area();

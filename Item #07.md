@@ -23,7 +23,7 @@
 ####Use case of Termination Method
    * invoke termination method in finalizer just in case
    * leave a log if current object never has not yet called termination method before finalizer calls it
-```
+```java
 FileInputStream fileInputStream = new FileInputStream();
 try {
    ...
@@ -35,7 +35,7 @@ try {
 ```
 
 ####How to override Finalizer
-```
+```java
 // Manual finalizer chaining
 @Override protected void finalize() throws Throwable {
    try {
@@ -49,7 +49,7 @@ try {
 ####[Finalizer Guardian Example](http://stackoverflow.com/questions/6872857/how-does-a-finalizer-guardian-work-in-java)
    * If a subclass implementor overrides a superclass finalizer but forgets to invoke the superclass finalizer
 
-```
+```java
 public class Parent {
 
    public static void main(final String[] args) throws Exception {
