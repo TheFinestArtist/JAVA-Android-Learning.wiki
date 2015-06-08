@@ -19,7 +19,7 @@
 **Classes and Interfaces**  
 >**[Item 13](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-13)**: *Minimize the accessibility of classes and members*  
 >**[Item 14](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-14)**: *Inpublic classes, use accessor methods, not public fields*  
->**[Item 15](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-15)**: *Minimize mutability]  
+>**[Item 15](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-15)**: *Minimize mutability*  
 >**[Item 16](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-16)**: *Favor composition over inheritance*  
 >**[Item 17](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-17)**: *Design and document for inheritance or else prohibit it*  
 >**[Item 18](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-18)**: *Prefer interfaces to abstract classes*  
