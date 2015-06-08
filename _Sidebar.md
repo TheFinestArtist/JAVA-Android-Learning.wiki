@@ -1,7 +1,7 @@
 **[Java Basics](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Java-Basics)**  
 
 **Creating and Destroying Objects**
->*[Item 01](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-01)*: Consider static factory methods instead of constructors  
+>**[Item 01](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-01)**: Consider static factory methods instead of constructors  
 >*Item 02:* [Consider a builder when faced with many constructor parameters](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-02)  
 >*Item 03:* [Enforce the singleton property with a private constructor or an enum type](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-03)  
 >**_Item 04:_** [Enforce noninstantiability with a private constructor](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-04)  
