@@ -29,7 +29,20 @@
 >**[Item 22](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-22)**: *Favor static member classes over nonstatic*  
 
 **Generics**  
+>**[Item 23](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-23)**: *Don’t use raw types in new code*  
+>**[Item 24](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-24)**: *Eliminate unchecked warnings*  
+>**[Item 25](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-25)**: *Prefer lists to arrays*  
+>**[Item 26](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-26)**: *Favor generic types*  
+>**[Item 27](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-27)**: *Favor generic methods*  
+>**[Item 28](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-28)**: *Use bounded wild cards to increase API flexibility*  
+>**[Item 29](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-29)**: *Consider typesafe heterogeneous containers*  
+
 **Enums and Annotations**  
+>**[Item 30](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-30)**: *Use enums instead of int constants*  
+>**[Item 31](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-31)**: *Use instance fields instead of ordinals*  
+>**[Item 32](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-32)**: *Use EnumSet instead of bit fields*  
+>**[Item 33](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-33)**: *Use Enum Map instead of ordinal indexing*  
+
 **Methods**  
 **General Programming**  
 **Exceptions**  
