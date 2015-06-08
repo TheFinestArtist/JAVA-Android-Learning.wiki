@@ -1,4 +1,4 @@
-**[Java Basics]**(https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Java-Basics)  
+**[Java Basics](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Java-Basics)**  
 
 **Creating and Destroying Objects**  
 **Item 01:** [Consider static factory methods instead of constructors](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-01)  
@@ -35,4 +35,4 @@
 **Exceptions**  
 **Concurrency**  
 **Serialization**  
-**[Effective Java 2/E]**(https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Effective\ Java/Effective.Java.2nd.Edition.May.2008.3000th.Release.pdf)  
+**[Effective Java 2/E](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Effective\ Java/Effective.Java.2nd.Edition.May.2008.3000th.Release.pdf)**  
