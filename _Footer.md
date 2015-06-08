@@ -1,6 +1,4 @@
 ## Author
-```
-Name     : Leonardo Taehwan Kim
-Email    : contact@thefinestartist.com
-Website  : https://www.thefinestartist.com
-```
+Leonardo Taehwan Kim  
+contact@thefinestartist.com  
+https://www.thefinestartist.com
