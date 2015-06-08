@@ -2,8 +2,8 @@
 
 **Creating and Destroying Objects**
 *Item 01:* [Consider static factory methods instead of constructors](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-01)  
-**Item 02:** [Consider a builder when faced with many constructor parameters](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-02)  
-**Item 03:** [Enforce the singleton property with a private constructor or an enum type](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-03)  
+*Item 02:* [Consider a builder when faced with many constructor parameters](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-02)  
+*Item 03:* [Enforce the singleton property with a private constructor or an enum type](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-03)  
 **Item 04:** [Enforce noninstantiability with a private constructor](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-04)  
 **Item 05:** [Avoid creating unnecessary objects](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-05)  
 **Item 06:** [Eliminate obsolete object references](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-06)  
