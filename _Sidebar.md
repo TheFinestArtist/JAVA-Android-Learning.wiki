@@ -1,7 +1,7 @@
 [Java Basics](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item00)  
 Creating and Destroying Objects  
-   1. [Consider static factory methods instead of constructors](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item01)
-   2. [Consider a builder when faced with many constructor parameters](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item02)
+   * [Consider static factory methods instead of constructors](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item01)
+   * [Consider a builder when faced with many constructor parameters](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item02)
 
 Methods Common to All Objects  
 Classes and Interfaces  
