@@ -1,6 +1,7 @@
 ##Effective Java
 
 ####[Effective Java 2/e](https://books.google.co.kr/books/about/Effective_Java.html?id=ka2VUBqHiWkC&hl=en)
+####[Download](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Effective\ Java/Effective.Java.2nd.Edition.May.2008.3000th.Release.pdf)
 
 ####References
   * https://github.com/mgp/book-notes/blob/master/effective-java-2nd-edition.markdown
