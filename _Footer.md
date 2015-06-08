@@ -1,4 +1,2 @@
-###Author
-**Leonardo Taehwan Kim**  
-**contact@thefinestartist.com**  
-**https://www.thefinestartist.com**
+**Author**
+**Leonardo Taehwan Kim** [Email](contact@thefinestartist.com)[Homepage](https://www.thefinestartist.com)
