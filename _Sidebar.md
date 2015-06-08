@@ -1,17 +1,18 @@
-1. [Java Basics](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-00)
-2. Creating and Destroying Objects
-   1. [Consider static factory methods instead of constructors](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-01)
-   2. [Consider a builder when faced with many constructor parameters](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-02)
-   3. [Enforce the singleton property with a private constructor or an enum type](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-03)
-   4. [Enforce noninstantiability with a private constructor](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-04)
-   5. [Avoid creating unnecessary objects](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-05)
-   6. [Eliminate obsolete object references](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-06)
-   7. [Avoid finalizers](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-07)
-3. Methods Common to All Objects
-   8. [Obey the general contract when overriding equals](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-08)
-   9. [Always override hashCode when you override equals](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-09)
-   10. [Always override toString](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-10)
-   11. [Override clone judiciously](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-11)
+[Java Basics](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-00)  
+Creating and Destroying Objects  
+
+1. [Consider static factory methods instead of constructors](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-01)
+2. [Consider a builder when faced with many constructor parameters](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-02)
+3. [Enforce the singleton property with a private constructor or an enum type](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-03)
+4. [Enforce noninstantiability with a private constructor](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-04)
+5. [Avoid creating unnecessary objects](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-05)
+6. [Eliminate obsolete object references](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-06)
+7. [Avoid finalizers](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-07)
+   * Methods Common to All Objects  
+8. [Obey the general contract when overriding equals](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-08)
+9. [Always override hashCode when you override equals](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-09)
+10. [Always override toString](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-10)
+11. [Override clone judiciously](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-11)
    12. [Consider implementing Comparable](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-12)
 4. Classes and Interfaces
    13. [Minimize the accessibility of classes and members](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-13)
