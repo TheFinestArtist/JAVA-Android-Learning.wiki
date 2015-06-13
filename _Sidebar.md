@@ -42,8 +42,16 @@
 >**[Item 31](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-31)**: *Use instance fields instead of ordinals*  
 >**[Item 32](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-32)**: *Use EnumSet instead of bit fields*  
 >**[Item 33](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-33)**: *Use Enum Map instead of ordinal indexing*  
+>**[Item 34](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-34)**: *Emulate extensible enums with interfaces*  
+>**[Item 35](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-35)**: *Prefer annotations to naming patterns*  
+>**[Item 36](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-36)**: *Consistently use the Override annotation*  
+>**[Item 37](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-37)**: *Use marker interfaces to define types*  
 
 **Methods**  
+>**[Item 38](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-38)**: *Check parameters for validity*  
+>**[Item 39](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-39)**: *Make defensive copies when needed*  
+>**[Item 40](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-40)**: *Design method signatures carefully*  
+
 **General Programming**  
 **Exceptions**  
 **Concurrency**  
