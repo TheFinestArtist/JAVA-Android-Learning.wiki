@@ -2,7 +2,7 @@
 
 ####Bit field
 The bit field representation also lets you perform set operations such as union and intersection efficiently using bitwise arithmetic
-```
+```java
 // Bit field enumeration constants - OBSOLETE!
 public class Text {
    public static final int STYLE_BOLD
@@ -18,7 +18,7 @@ text.applyStyles(STYLE_BOLD | STYLE_ITALIC);
 ```
 
 ####EnumSet
-```
+```java
 // EnumSet - a modern replacement for bit fields
 public class Text {
    public enum Style { BOLD, ITALIC, UNDERLINE, STRIKETHROUGH }

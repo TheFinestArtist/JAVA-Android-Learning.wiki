@@ -1,7 +1,7 @@
 ##Use Enum Map instead of ordinal indexing
 
 ####Ordinal indexing
-```
+```java
 public class Herb {
    public enum Type { ANNUAL, PERENNIAL, BIENNIAL }
 
@@ -41,7 +41,7 @@ for (int i = 0; i < herbsByType.length; i++) {
 3. When you access an array that is indexed by an enum’s ordi- nal, it is your responsibility to use the correct int value
 
 ####EnumMap
-```
+```java
 // Using an EnumMap to associate data with an enum
 Map<Herb.Type, Set<Herb>> herbsByType = new EnumMap<Herb.Type, Set<Herb>>(Herb.Type.class);
 
@@ -55,7 +55,7 @@ System.out.println(herbsByType);
 ```
 
 ####Phase Transition Example
-```
+```java
 // Using ordinal() to index array of arrays - DON'T DO THIS!
 public enum Phase { SOLID, LIQUID, GAS;
    public enum Transition {

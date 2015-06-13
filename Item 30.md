@@ -215,5 +215,4 @@ enum PayrollDay {
       }
    }
 }
-
 ```
