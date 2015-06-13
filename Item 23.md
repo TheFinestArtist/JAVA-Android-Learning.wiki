@@ -24,7 +24,7 @@ Advantages of Generic and Parameterized type
 *Ray type are provided only for compatibility and interoperability with legacy code that predates the introduction of generics*
 
 ####Raw type
-```
+```java
 /**
  * My stamp collection. Contains only Stamp instances.
  */
@@ -41,7 +41,7 @@ for (Iterator i = stamps.iterator(); i.hasNext();) {
 ```
 
 ####Parameterized type
-```
+```java
 List<String> strings  = new List<String>();
 strings.add(new String());
 
@@ -57,11 +57,11 @@ for (Iterator<Stamp> i = stamps.iterator(); i.hasNext(); ) {
 }
 ```
 
-###List v/s List<Object>
+###List v/s List&lt;Object&gt;
 * List has opted out of generic type checking
-* List<Object> has explicitly told the compiler that it is capable of holding objects of any type
+* List&lt;Object&gt; has explicitly told the compiler that it is capable of holding objects of any type
 
-```
+```java
 // Uses raw type (List) - fails at runtime!
 public static void main(String[] args) {
    List<String> strings = new ArrayList<String>();
@@ -91,7 +91,7 @@ private static <E> void safeAdd(List<E> list, E e) {
 ```
 
 ###Unbounded wildcard type
-```
+```java
 // Use of raw type for unknown element type - don't do this!
 static int numElementsInCommon(Set s1, Set s2) {
    int result = 0;
@@ -111,6 +111,6 @@ static int numElementsInCommon(Set<?> s1, Set<?> s2) {
 }
 ```
 
-###List<?> v/s List<? extends Number>
-* Only null can be added to List<?>
-* Number or Object extending Number can be added to List<? extends Number>
+###List&lt;?&gt; v/s List&lt;? extends Number&gt;
+* Only null can be added to List&lt;?&gt;
+* Number or Object extending Number can be added to List&lt;? extends Number&gt;
