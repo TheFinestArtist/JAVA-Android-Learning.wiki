@@ -15,6 +15,12 @@
 | Generic method          | static E List<E> asList(E[] a) | Item 27     |
 | Type token              | String.class                   | Item 29     |
 
+Generic Convention
+* T is meant to be a Type
+* E is meant to be an Element (List<E>: a list of Elements)
+* K is Key (in a Map<K,V>)
+* V is Value (as a return value or mapped value)
+
 Advantages of Generic and Parameterized type
 1. Suggest type-safe way to implement codes
 2. Warning on compile time
