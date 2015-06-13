@@ -1,8 +1,8 @@
 ##Favor generic types
 
 ####Prime candidate for generification
-*have to cast objects that are popped off the stack*  
-*those casts might fail at runtime*  
+* have to cast objects that are popped off the stack
+* those casts might fail at runtime
 ```java
 // Object-based collection - a prime candidate for generics
 public class Stack {
