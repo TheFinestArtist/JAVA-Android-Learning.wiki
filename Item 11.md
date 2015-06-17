@@ -19,10 +19,10 @@ will be true, and the expression
 will be true, but these are not absolute requirements. While it is typically the case that  `x.clone().equals(x)`  
 will be true, this is not an absolute requirement. Copying an object will typically entail creating a new instance of its class, but it may require copying of internal data structures as well. No constructors are called.
 
-   * If you override the clone method in a nonfinal class, you should return an object obtained by invoking super.clone()
-      * super.clone() methods copys primitive values automatically
-   * In practice, a class that implements Cloneable is expected to provide a properly functioning public clone() method.
-   * clone() method functions as another constructor; you must ensure that it does no harm to the original object and that it properly establishes invariants on the clone
+* If you override the clone method in a nonfinal class, you should return an object obtained by invoking super.clone()
+   * super.clone() methods copys primitive values automatically
+* In practice, a class that implements Cloneable is expected to provide a properly functioning public clone() method.
+* clone() method functions as another constructor; you must ensure that it does no harm to the original object and that it properly establishes invariants on the clone
 
 **Example #1**
 ```java
@@ -87,17 +87,17 @@ public class HashTable implements Cloneable {
 ```
 
 ####Conclusion
-   * All classes that implement Cloneable should override clone
-   * clone() method should first call super.clone and then fix any fields that need to be fixed
-   * Do not make any interface which extends cloneable
-   * Do not implement cloneable for any classe designed for inheritance
+* All classes that implement Cloneable should override clone
+* clone() method should first call super.clone and then fix any fields that need to be fixed
+* Do not make any interface which extends cloneable
+* Do not implement cloneable for any classe designed for inheritance
 
 ####Alternatives
-   * Copy constructor
+* Copy constructor
    ```java
    public Yum(Yum yum);
    ```
-   * Copy factory
+* Copy factory
    ```java
    public static Yum newInstance(Yum yum);
    ```

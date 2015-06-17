@@ -42,13 +42,13 @@ public class Stack {
 }
 ```
 
-   * Common source of memory leak
-      * Cache
-      * Listeners and Callbacks
-   * Use WeakReference to avoid memory leak
-   * Typically discovered by
-      * careful code inspection
-      * aid of a debugging tool known as a "Heap Profiler"
+* Common source of memory leak
+   * Cache
+   * Listeners and Callbacks
+* Use WeakReference to avoid memory leak
+* Typically discovered by
+   * careful code inspection
+   * aid of a debugging tool known as a "Heap Profiler"
 
 ```java
 // http://www.javalobby.org/java/forums/t19468.html

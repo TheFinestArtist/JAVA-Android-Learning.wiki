@@ -4,20 +4,20 @@
 An immutable class is simply a class whose instances cannot be modified
 
 ####Immutable class examples
-   * String
-   * Boxed primitive classes
-   * BigInteger and BigDecimal
+* String
+* Boxed primitive classes
+* BigInteger and BigDecimal
 
 ####Advantage of immutable classes
-   * Easier to design, implement, and use
-   * Less prone to error and are more secure
+* Easier to design, implement, and use
+* Less prone to error and are more secure
 
 ####Rules to follow to make immutable classes
-   1. Don’t provide any methods that modify the object’s state
-   2. Ensure that the class can’t be extended
-   3. Make all fields final
-   4. Make all fields private
-   5. Ensure exclusive access to any mutable components
+1. Don’t provide any methods that modify the object’s state
+2. Ensure that the class can’t be extended
+3. Make all fields final
+4. Make all fields private
+5. Ensure exclusive access to any mutable components
 
 ```java
 public final class Complex {
@@ -89,14 +89,14 @@ public final class Complex {
 ```
 
 ####Advantages of immutable objects
-   1. Immutable objects are simple
-   2. Immutable objects are inherently thread-safe; they require no synchronization
-   3. Immutable objects can be shared freely
-   ```java
-   public static final Complex ZERO = new Complex(0, 0);
-   public static final Complex ONE  = new Complex(1, 0);
-   public static final Complex I    = new Complex(0, 1);
-   ```
-   4. Not only can you share immutable objects, but you can share their internals
-   5. Immutable objects make great building blocks for other objects (i.e. map, set)
-   6. The only real disadvantage of immutable classes is that they require a separate object for each distinct value
+1. Immutable objects are simple
+2. Immutable objects are inherently thread-safe; they require no synchronization
+3. Immutable objects can be shared freely
+```java
+public static final Complex ZERO = new Complex(0, 0);
+public static final Complex ONE  = new Complex(1, 0);
+public static final Complex I    = new Complex(0, 1);
+```
+4. Not only can you share immutable objects, but you can share their internals
+5. Immutable objects make great building blocks for other objects (i.e. map, set)
+6. The only real disadvantage of immutable classes is that they require a separate object for each distinct value

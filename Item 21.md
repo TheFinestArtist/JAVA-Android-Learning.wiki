@@ -47,9 +47,9 @@ class Host {
 ####Conclusion
 **Primary use of function pointers is to implement the Strategy pattern.**
 
-   1. declare an interface to represent the strategy
-   2. a class that implements this interface for each concrete strategy
+1. declare an interface to represent the strategy
+2. a class that implements this interface for each concrete strategy
 
 
-   * When a concrete strategy is used only once, it is typically declared and instantiated as an anonymous class
-   * When a concrete strategy is designed for repeated use, it is generally implemented as a private static member class and exported in a public static final field whose type is the strategy interface.
+* When a concrete strategy is used only once, it is typically declared and instantiated as an anonymous class
+* When a concrete strategy is designed for repeated use, it is generally implemented as a private static member class and exported in a public static final field whose type is the strategy interface.

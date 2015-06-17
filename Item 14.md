@@ -1,7 +1,7 @@
 ##Inpublic classes, use accessor methods, not public fields
 
-   * If a class is accessible outside its package, provide accessor methods
-   * if a class is package-private or is a private nested class, there is nothing inherently wrong with exposing its data fields
+* If a class is accessible outside its package, provide accessor methods
+* if a class is package-private or is a private nested class, there is nothing inherently wrong with exposing its data fields
 
 ```java
 // Encapsulation of data by accessor methods and mutators
@@ -22,7 +22,7 @@ class Point {
 }
 ```
 
-   * While it’s never a good idea for a public class to expose fields directly, it is less harmful if the fields are immutable.
+* While it’s never a good idea for a public class to expose fields directly, it is less harmful if the fields are immutable.
 
 ```java
 // Public class with exposed immutable fields - questionable

@@ -1,8 +1,8 @@
 ##Favor composition over inheritance
 
 ####Safe way to use inheritance
-   * Where the subclass and the superclass implementations are under the control of the same programmers
-   * When extending classes specifically designed and documented for extension
+* Where the subclass and the superclass implementations are under the control of the same programmers
+* When extending classes specifically designed and documented for extension
 
 ```java
 // Broken - Inappropriate use of inheritance!

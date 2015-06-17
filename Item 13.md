@@ -3,18 +3,18 @@
 ####[Information Hiding](http://en.wikipedia.org/wiki/Information_hiding) or [Encapsulation](goo.gl/Asgxp4)
 > Principle of segregation of the design decisions in a computer program that are most likely to change, thus protecting other parts of the program from extensive modification if the design decision is changed. The protection involves providing a stable interface which protects the remainder of the program from the implementation (the details that are most likely to change).
 
-   * Decouples the modules that comprise a system, allowing them to be developed, tested, optimized, used, understood, and modified in isolation
-   * Speeds up system development because modules can be developed in parallel
-   * Eases the burden of maintenance because modules can be understood more quickly and debugged with little fear of harming other modules
-   * Enables effective performance tuning: once a system is complete and profiling has determined which modules are causing performance problems
+* Decouples the modules that comprise a system, allowing them to be developed, tested, optimized, used, understood, and modified in isolation
+* Speeds up system development because modules can be developed in parallel
+* Eases the burden of maintenance because modules can be understood more quickly and debugged with little fear of harming other modules
+* Enables effective performance tuning: once a system is complete and profiling has determined which modules are causing performance problems
 
 ####Public Class
-   * Instance fields should never be public:
-      * Impossible to take any action when the field is modified
-      * Mostly private
-      * Sometimes package-private
-      * Protected fields is part of the class’s exported API and must be supported forever
-      * Classes with public mutable fields are not thread-safe
+* Instance fields should never be public:
+   * Impossible to take any action when the field is modified
+   * Mostly private
+   * Sometimes package-private
+   * Protected fields is part of the class’s exported API and must be supported forever
+   * Classes with public mutable fields are not thread-safe
 
 ####Public static final fields
 ```java
@@ -36,9 +36,9 @@ public static final Thing[] values() {
 ```
 
 ####Conclusion
-   * Always reduce accessibility as much as possible
-   * Prevent any stray classes, interfaces, or members from becoming a part of the API
-   * Except immutable public static final fields, public classes should have no public fields
+* Always reduce accessibility as much as possible
+* Prevent any stray classes, interfaces, or members from becoming a part of the API
+* Except immutable public static final fields, public classes should have no public fields
 
 ####Access Levels
 | Modifier    | Class | Package | Subclass | World |

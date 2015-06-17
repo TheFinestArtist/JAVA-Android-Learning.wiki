@@ -1,14 +1,14 @@
 ##Consider a builder when faced with many constructor parameters
 
 ####Advantages
-   1. Possible to apply invariant
-   2. Possible to accept multiple varargs parameters
-   3. Possible to make multiple objects with one builder object
+1. Possible to apply invariant
+2. Possible to accept multiple varargs parameters
+3. Possible to make multiple objects with one builder object
 
 ####Useful for class which
-   1. contains many fields
-   2. needs static factory methods
-   3. contains many optional fields
+1. contains many fields
+2. needs static factory methods
+3. contains many optional fields
 
 Telescoping Constructor Pattern, Java Bean Pattern, Builder Pattern
 
