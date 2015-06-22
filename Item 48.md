@@ -1,6 +1,6 @@
 ##Avoid float and double if exact answers are required
 
-* The float and double types are particularly ill- suited for monetary calculations
+* The float and double types are particularly ill-suited for monetary calculations
 * Use BigDecimal, int, or long for monetary calculations
 
 Using `double` and `float`
