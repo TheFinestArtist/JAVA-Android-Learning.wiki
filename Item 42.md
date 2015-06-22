@@ -27,6 +27,10 @@ static int min(int firstArg, int... remainingArgs) {
 
 ```java
 // Consider the case of Arrays.asList
+// This method was never designed to gather multiple arguments into a list
+// but it seemed like a good idea to retrofit it to do so when varargs were added to the platform
+
+// As a result, it became possible to do things like this
 List<String> homophones = Arrays.asList("to", "too", "two");
 
 // Obsolete idiom to print an array!
