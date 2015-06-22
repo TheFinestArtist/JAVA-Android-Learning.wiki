@@ -51,8 +51,19 @@
 >**[Item 38](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-38)**: *Check parameters for validity*  
 >**[Item 39](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-39)**: *Make defensive copies when needed*  
 >**[Item 40](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-40)**: *Design method signatures carefully*  
+>**[Item 41](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-41)**: *Use overloading judiciously*  
+>**[Item 42](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-42)**: *Use varargs judiciously*  
+>**[Item 43](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-43)**: *Return empty arrays or collections, not nulls*  
+>**[Item 44](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-44)**: *Write doc comments for all exposed API elements*  
 
 **General Programming**  
+>**[Item 45](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-45)**: *Minimize the scope of local variables*  
+>**[Item 46](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-46)**: *Prefer for-each loops to traditional for loops*  
+>**[Item 47](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-47)**: *Know and use the libraries*  
+>**[Item 48](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-48)**: *Avoid float and double if exact answers are required*  
+>**[Item 49](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-49)**: *Prefer primitive types to boxed primitives*  
+>**[Item 50](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-50)**: *Avoid strings where other types are more appropriate*  
+
 **Exceptions**  
 **Concurrency**  
 **Serialization**  
