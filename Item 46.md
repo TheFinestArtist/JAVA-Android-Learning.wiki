@@ -25,7 +25,7 @@ for (Element e : elements) {
 * Clarity
 * Bug prevention
 * No performance penalty
-* lets you iterate over any object that implements the Iterable interface
+* lets you iterate over any object that implements the Iterable interface  
    ```java
    public interface Iterable<E> {
       // Returns an iterator over the elements in this iterable
