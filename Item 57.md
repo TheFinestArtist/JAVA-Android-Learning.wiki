@@ -1,0 +1,1 @@
+##Use exceptions only for exceptional conditions

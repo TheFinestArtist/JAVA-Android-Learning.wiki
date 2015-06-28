@@ -63,8 +63,19 @@
 >**[Item 48](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-48)**: *Avoid float and double if exact answers are required*  
 >**[Item 49](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-49)**: *Prefer primitive types to boxed primitives*  
 >**[Item 50](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-50)**: *Avoid strings where other types are more appropriate*  
+>**[Item 51](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-51)**: *Beware the performance of string concatenation*  
+>**[Item 52](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-52)**: *Refer to objects by their interfaces*  
+>**[Item 53](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-53)**: *Prefer interfaces to reflection*  
+>**[Item 54](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-54)**: *Use native methods judiciously*  
+>**[Item 55](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-55)**: *Optimize judiciously*  
+>**[Item 56](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-56)**: *Adhere to generally accepted naming conventions*  
 
 **Exceptions**  
+>**[Item 57](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-57)**: *Use exceptions only for exceptional conditions*  
+>**[Item 58](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-58)**: *Use checked exceptions for recoverable conditions and runtime exceptions for programming errors*  
+>**[Item 59](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-59)**: *Avoid unnecessary use of checked exceptions*  
+>**[Item 60](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Item-60)**: *Favor the use of standard exceptions*  
+
 **Concurrency**  
 **Serialization**  
 **[Effective Java 2/E](https://github.com/TheFinestArtist/Realm-JAVA-Android-Learning/wiki/Effective\ Java/Effective.Java.2nd.Edition.May.2008.3000th.Release.pdf)**  
