@@ -9,9 +9,9 @@
 | Formal type parameter   | E                              | Item 23     |
 | Unbounded wildcard type | List<?>                        | Item 23     |
 | Raw type                | List                           | Item 23     |
-| Bounded type parameter  | List<E extends Number>         | Item 26     |
-| Recursive type bound    | List<T extends Comparable<T>>  | Item 27     |
-| Bounded wildcard type   | List<? extends Number>         | Item 28     |
+| Bounded type parameter  | List\<E extends Number>         | Item 26     |
+| Recursive type bound    | List\<T extends Comparable<T>>  | Item 27     |
+| Bounded wildcard type   | List\<? extends Number>         | Item 28     |
 | Generic method          | static E List<E> asList(E[] a) | Item 27     |
 | Type token              | String.class                   | Item 29     |
 
