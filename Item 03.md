@@ -14,7 +14,7 @@ public class Elvis {
 public class Elvis {
    private static final Elvis INSTANCE = new Elvis();
    private Elvis() {...}
-   public static Elvis getInstatnce() { return INSTANCE; }
+   public static Elvis getInstance() { return INSTANCE; }
 }
 ```
 ```java

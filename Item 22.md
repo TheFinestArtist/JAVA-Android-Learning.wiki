@@ -2,7 +2,7 @@
 
 Four kinds of nested classes
    1. **static member classes**  
-   ordinary class that happens to be declared inside another class and has access to all of the enclosing class’s members, even those declared private  
+   Ordinary class that happens to be declared inside another class and has access to all of the enclosing class’s members, even those declared private  
    i.e. One common use of a static member class is as a public helper class, useful only in conjunction with its outer class
    ```java
    class Outer {
