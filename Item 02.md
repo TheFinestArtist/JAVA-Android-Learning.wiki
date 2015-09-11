@@ -42,8 +42,7 @@ public class FoodTelescopingDemo {
    /**
    * Main Constructor - actually builds the object
    */
-   public FoodTelescopingDemo(int id, String name, int calories, int servingSize, int fat,
-      String description) {
+   public FoodTelescopingDemo(int id, String name, int calories, int servingSize, int fat, String description) {
       this.id = id;
       this.name = name;
       this.calories = calories;
